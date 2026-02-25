@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacts</title>
+</head>
+<body>
+    <h1>Fill out the Form</h1>
+    <form>
+        <!--Name-->
+        <div>
+            <label for="firstname">FirstName</label><br>
+            <input type="text" name="firstname" placeholder="Enter you fname" required>
+        </div>
+        <br> <hr>
+         <div>
+            <label for="lastname">LastName</label><br>
+            <input type="text" name="lastname" placeholder="Enter your lname" required>
+        </div>
+
+        <!--Email-->
+        <br><hr>
+        <div>
+            <label for="email">Email</label><br>
+            <input type="email" name="email" placeholder="@gmail.com" required>
+        </div>
+
+        <!--Age-->
+        <br><hr>
+        <div>
+            <label for="age">Age</label>
+            <input type="number" name="age" placeholder="Enter you age" min="1" max="120">
+        </div>
+
+        <!--Message-->
+        <br><hr>
+        <div>
+            <label for="message">Message</label>
+            <textarea name="message" id="ms" placeholder="Description" required></textarea>
+        </div>
+
+        <!--Options-->
+        <br><hr>
+        <div>
+            <label for="topics">Topics</label>
+            <select name="topics" id="tp" >
+                <option value="general">General</option>
+                <option value="support">Support</option>
+                <option value="feedback">Feedback</option>
+            </select>
+        </div>
+
+        <!--radio-->
+        <br><hr>
+        <div>
+            <p>Contact method</p>
+            
+            <input type="radio" id="email" name="contact" value="email">
+            <label for="email">Email</label><br>
+
+            <input type="radio" id="phone" name="contact" value="phone">
+            <label for="phone">Phone</label>
+        </div>
+        
+        <!--button-->
+        <br><hr>
+        <button>Submit</button>
+    </form>
+</body>
+</html>
